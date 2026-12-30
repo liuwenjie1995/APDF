@@ -1,0 +1,98 @@
+{
+  "Kl_10__DC3WD_TitleOnly_b10_vs_RRF_k60": {
+    "mean_a": 0.3782705099778271,
+    "mean_b": 0.3782705099778271,
+    "diff": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "significant": false
+  },
+  "Kl_10__DC3WD_TitleOnly_b10_vs_NEST_k0": {
+    "mean_a": 0.3782705099778271,
+    "mean_b": 0.3893569844789357,
+    "diff": -0.011086474501108648,
+    "ci_low": -0.022172949002217297,
+    "ci_high": -0.0004434589800443459,
+    "significant": true
+  },
+  "Kl_10__DC3WD_Hybrid_b05_vs_RRF_k60": {
+    "mean_a": 0.3782705099778271,
+    "mean_b": 0.3782705099778271,
+    "diff": 0.0,
+    "ci_low": -0.003991130820399113,
+    "ci_high": 0.003991130820399113,
+    "significant": false
+  },
+  "Kl_10__DC3WD_Hybrid_b05_vs_NEST_k0": {
+    "mean_a": 0.3782705099778271,
+    "mean_b": 0.3893569844789357,
+    "diff": -0.011086474501108648,
+    "ci_low": -0.022172949002217297,
+    "ci_high": -0.0004434589800443459,
+    "significant": true
+  },
+  "Kl_10__DC3WD_DenseOnly_b00_vs_RRF_k60": {
+    "mean_a": 0.3738359201773836,
+    "mean_b": 0.3782705099778271,
+    "diff": -0.004434589800443459,
+    "ci_low": -0.009312638580931265,
+    "ci_high": 0.0,
+    "significant": false
+  },
+  "Kl_10__DC3WD_DenseOnly_b00_vs_NEST_k0": {
+    "mean_a": 0.3738359201773836,
+    "mean_b": 0.3893569844789357,
+    "diff": -0.015521064301552107,
+    "ci_low": -0.0270509977827051,
+    "ci_high": -0.004878048780487805,
+    "significant": true
+  },
+  "Kl_20__DC3WD_TitleOnly_b10_vs_RRF_k60": {
+    "mean_a": 0.3698447893569845,
+    "mean_b": 0.3698447893569845,
+    "diff": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "significant": false
+  },
+  "Kl_20__DC3WD_TitleOnly_b10_vs_NEST_k0": {
+    "mean_a": 0.3698447893569845,
+    "mean_b": 0.3924611973392461,
+    "diff": -0.02261640798226164,
+    "ci_low": -0.03325942350332594,
+    "ci_high": -0.012860310421286032,
+    "significant": true
+  },
+  "Kl_20__DC3WD_Hybrid_b05_vs_RRF_k60": {
+    "mean_a": 0.3698447893569845,
+    "mean_b": 0.3698447893569845,
+    "diff": 0.0,
+    "ci_low": -0.0022172949002217295,
+    "ci_high": 0.0022172949002217295,
+    "significant": false
+  },
+  "Kl_20__DC3WD_Hybrid_b05_vs_NEST_k0": {
+    "mean_a": 0.3698447893569845,
+    "mean_b": 0.3924611973392461,
+    "diff": -0.02261640798226164,
+    "ci_low": -0.032815964523281595,
+    "ci_high": -0.012860310421286032,
+    "significant": true
+  },
+  "Kl_20__DC3WD_DenseOnly_b00_vs_RRF_k60": {
+    "mean_a": 0.3694013303769401,
+    "mean_b": 0.3698447893569845,
+    "diff": -0.0004434589800443459,
+    "ci_low": -0.0031042128603104213,
+    "ci_high": 0.0022172949002217295,
+    "significant": false
+  },
+  "Kl_20__DC3WD_DenseOnly_b00_vs_NEST_k0": {
+    "mean_a": 0.3694013303769401,
+    "mean_b": 0.3924611973392461,
+    "diff": -0.023059866962305987,
+    "ci_low": -0.03325942350332594,
+    "ci_high": -0.013303769401330377,
+    "significant": true
+  }
+}

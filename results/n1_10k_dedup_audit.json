@@ -1,0 +1,8 @@
+{
+  "n_bg_original": 10000,
+  "n_removed_exact": 145,
+  "n_removed_whitespace_norm_extra": 1,
+  "n_removed_total": 146,
+  "n_removed_matching_dev_gold_text": 33,
+  "n_bg_dedup": 9854
+}
